@@ -6,21 +6,45 @@ Ingenious Studio follows a **local-first RAG + agent architecture**.
 
 ## High-Level Overview
 
-User interacts via:
-- GUI (Electron)
-- CLI
+Ingenious Studio is a **desktop-first application** where the user interacts through a graphical interface.
 
-Both feed into a shared core engine.
+All actions are routed through a central orchestration layer that coordinates:
+- document ingestion and retrieval (RAG),
+- AI model interactions,
+- GitHub automation workflows.
 
-User
-├── GUI
-├── CLI
-↓
-Core Orchestrator
-├── Document Loader
-├── Vector Store
-├── LLM Interface
-└── GitHub Agent Engine
+The system is designed to run **entirely on the local machine**, with external calls only to explicitly configured APIs.
+
+
+### System Architecture Diagram
+
+```mermaid
+flowchart TD
+    User[User]
+
+    User --> GUI[Desktop GUI]
+
+    GUI --> Core[Core Orchestrator]
+
+    Core --> DocLoader[Document Loader]
+    Core --> VectorDB[Local Vector Store]
+    Core --> GHAgent[GitHub Agent Engine]
+    Core --> LLM[LLM Interface]
+
+    DocLoader --> VectorDB
+    VectorDB --> Core
+
+    LLM --> ExternalLLM[LLM APIs]
+    GHAgent --> GitHub[GitHub API]
+
+    subgraph Local Machine
+        GUI
+        Core
+        DocLoader
+        VectorDB
+        GHAgent
+    end
+```
 
 
 ---
@@ -61,5 +85,9 @@ Core Orchestrator
 - LLM APIs (user-provided keys)
 - GitHub API
 
-No backend servers.
+No backend servers are required.  
+All application state and data remain local to the user’s machine.
+
+
+
 
