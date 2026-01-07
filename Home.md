@@ -1,56 +1,84 @@
 # Ingenious Studio
 
-Ingenious Studio is a **local-first AI desktop platform for developers** that combines:
+**Ingenious Studio is a notebook-first AI workspace that helps you understand information, generate work, and safely delegate execution.**
 
-- Notebook-style document research and summarization
-- AI-powered GitHub automation
-- Bring-your-own-model (BYOM) flexibility
-- Full transparency into AI behavior
+It is designed for developers and technical builders who want AI to act as a **thinking partner and execution assistant**, without losing visibility or control.
 
-The goal is simple:
+---
 
-> **Give developers an AI co-pilot they can trust, inspect, and control.**
+## What Does “Notebook-First” Mean?
+
+In Ingenious Studio, the **notebook is the center of everything**.
+
+You:
+- Collect documents, notes, and references
+- Ask questions and explore ideas in context
+- Generate drafts, plans, or code incrementally
+- Decide when (and if) AI should execute actions
+
+The notebook is not just for reading — it is where **thinking, generation, and delegation converge**.
+
+---
+
+## Core Capabilities
+
+### Understand Information
+- Upload and organize documents (PDFs, text, code)
+- Ask questions across your materials using AI
+- Get grounded answers backed by your own data (RAG)
+- Summarize dense or technical content
+
+### Generate Work
+- Turn understanding into outputs: explanations, drafts, plans, or code
+- Iterate inside the notebook with full context preserved
+- Keep generation transparent and reviewable
+
+### Safely Delegate Execution
+- Delegate well-scoped tasks (e.g. GitHub issues) to AI agents
+- Review every proposed change before approval
+- Maintain a strict human-in-the-loop workflow
+- No silent actions, no autonomous merges
 
 ---
 
 ## Why Ingenious Studio?
 
-Modern AI tools often:
-- Hide prompts and reasoning
-- Modify code without clear diffs
-- Require cloud-first workflows
+Most AI tools today either:
+- Act like black boxes, or
+- Push users toward fully autonomous behavior
 
 Ingenious Studio takes a different approach.
 
-### Core Principles
+### Design Principles
 
-- **Local-first** – Documents, embeddings, and logs stay on your machine
-- **Developer control** – You review every diff and AI action
-- **Model-agnostic** – Use your own OpenAI / Claude API keys
-- **CLI + GUI parity** – Everything is scriptable
-- **Auditability** – Prompts, responses, and agent steps are visible
+- **Notebook-first** – Thinking comes before execution
+- **Human-in-control** – AI proposes, humans decide
+- **Local-first** – Your data stays on your machine
+- **Transparent by default** – Prompts, outputs, and actions are visible
+- **Composable workflows** – Understand → Generate → Delegate
 
 ---
 
 ## Who Is This For?
 
-Primary users:
-- Solo developers
-- Technical founders
-- Power users
-- Open-source contributors
+Ingenious Studio is built primarily for:
 
-If you live in GitHub, read dense docs, and want AI without loss of control — this tool is for you.
+- Developers
+- Technical founders
+- Solo builders
+- Power users working with complex codebases and documents
+
+If you want AI to **extend your thinking** rather than replace your judgment, this workspace is for you.
 
 ---
 
-## High-Level Capabilities
+## High-Level Use Cases
 
-- 📚 Ask questions across your own documents (RAG)
-- 🧠 Summarize technical material
-- 🤖 Assign GitHub issues to AI agents
-- 🔍 Review AI-generated code via diffs
-- 🛠 Automate workflows via CLI
+- Research a specification or codebase in a notebook
+- Build understanding before writing or changing code
+- Generate drafts, designs, or implementation plans
+- Delegate a GitHub task to an AI agent and review the diff
+- Maintain a permanent, inspectable trail of AI-assisted work
 
 ---
 
@@ -58,7 +86,14 @@ If you live in GitHub, read dense docs, and want AI without loss of control — 
 
 - **Current phase:** MVP
 - **Platform:** Desktop (Electron)
-- **License:** TBD
-- **Data model:** Local-first
+- **Architecture:** Local-first, notebook-centric
+- **AI models:** Bring Your Own Model (OpenAI, Claude)
 
-See the **Roadmap** for details.
+See the **MVP** and **Roadmap** pages for detailed scope and direction.
+
+---
+
+### Guiding Philosophy
+
+> Ingenious Studio is not about replacing developers.  
+> It is about giving them a **workspace where AI helps them think clearly, create deliberately, and execute safely**.
