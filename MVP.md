@@ -24,6 +24,30 @@ Allows developers to upload documents and query them using AI.
 4. On query, relevant chunks are retrieved
 5. Retrieved context is injected into the LLM prompt
 
+### RAG Pipeline Diagram
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant UI as Desktop GUI
+    participant Loader as Document Loader
+    participant Vector as Vector Store
+    participant LLM as LLM API
+
+    User->>UI: Upload documents
+    UI->>Loader: Parse & chunk documents
+    Loader->>LLM: Generate embeddings
+    LLM-->>Loader: Embeddings
+    Loader->>Vector: Store embeddings
+
+    User->>UI: Ask question
+    UI->>Vector: Similarity search
+    Vector-->>UI: Relevant chunks
+    UI->>LLM: Prompt + retrieved context
+    LLM-->>UI: Answer
+    UI-->>User: Display response
+```
+
 ### Included in MVP
 
 - Local ingestion
