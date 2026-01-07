@@ -102,7 +102,6 @@ No hosted models. No forced subscriptions.
 ## 4. Desktop & Developer Tooling
 
 - Cross-platform desktop app (Electron)
-- Full CLI support
 - Verbose logging
 - Prompt and response visibility
 - Diff-based code review
